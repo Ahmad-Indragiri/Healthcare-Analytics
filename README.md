@@ -104,6 +104,30 @@ Healthcare providers face challenges in optimizing cancer treatment plans due to
 
 ---
 
+## 📊 Statistical Significance Analysis
+
+A rigorous statistical evaluation was conducted to validate the influence of key patient attributes on survival outcomes:
+
+- **Chi-Square Test (Smoking Status)**  
+  - p-value = **0.4218**  
+  - ❌ Not statistically significant  
+  - 👉 Smoking status does **not show strong correlation** with survival in this dataset  
+
+- **T-Test (Tumor Size vs Survival)**  
+  - p-value = **0.0000**  
+  - ✅ Highly statistically significant  
+  - 👉 Tumor size is a **critical predictor of mortality**  
+
+### 🧠 Interpretation
+
+- Behavioral factors (e.g., smoking) may **not directly influence survival outcomes** in this dataset  
+- Clinical indicators (e.g., tumor size) are **far more impactful and reliable**  
+
+🚨 **Implication:**  
+Clinical decision-making should prioritize **objective medical features** over behavioral assumptions.
+
+---
+
 ## 🤖 Model Development
 
 ### Algorithm:
@@ -169,14 +193,5 @@ The model performs well overall but struggles with **minority class (Deceased)**
 - Scikit-learn
 - Matplotlib / Seaborn
 - Jupyter Notebook / VS Code
-
----
-
-## 📈 Key Takeaways
-
-✔ Cancer stage and tumor size are dominant survival predictors  
-✔ Model achieves strong ROC-AUC (0.85)  
-✔ Class imbalance significantly impacts clinical usability  
-✔ Recall optimization is critical in healthcare ML  
 
 ---
